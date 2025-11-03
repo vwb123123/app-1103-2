@@ -1,0 +1,813 @@
+<response>
+<header>
+<resultCode>00</resultCode>
+<resultMsg>NORMAL SERVICE.</resultMsg>
+</header>
+<body>
+<items>
+<item>
+<mngNo/>
+<instlPlcNm>정도개발설계사무소</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 위성초등길 16</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 141-1</lctnLotnoAddr>
+<lat>35.5225726844</lat>
+<lot>127.7326382008</lot>
+<dtlPstn>정도개발설계사무소</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양카센터</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산샛길 17</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 202-24</lctnLotnoAddr>
+<lat>35.5230431244</lat>
+<lot>127.7337253166</lot>
+<dtlPstn>함양카센터 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>위성빌라</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 한들로 195</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 108-3</lctnLotnoAddr>
+<lat>35.5239750509</lat>
+<lot>127.7338731522</lot>
+<dtlPstn>위성빌라</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양웰가센트뷰아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1206-71</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 257</lctnLotnoAddr>
+<lat>35.5263127161</lat>
+<lot>127.7325663539</lot>
+<dtlPstn>함양웰가센트뷰아파트</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양교산지구 행복주택아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1206-27</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 1157</lctnLotnoAddr>
+<lat>35.5269059879</lat>
+<lot>127.7315187921</lot>
+<dtlPstn>함양교산지구 행복주택아파트</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>한마음아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1224</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 296</lctnLotnoAddr>
+<lat>35.5272977844</lat>
+<lot>127.7307292437</lot>
+<dtlPstn>한마음아파트 노모당 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양제일고등학교</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양배움길 27</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 210</lctnLotnoAddr>
+<lat>35.5252521592</lat>
+<lot>127.7323766777</lot>
+<dtlPstn>함양제일고 앞 다목적쉼터</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>위성아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산중앙길 33</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 149</lctnLotnoAddr>
+<lat>35.5229679252</lat>
+<lot>127.7320099713</lot>
+<dtlPstn>위성아파트 관리사무소 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>한솔슈퍼</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산중앙길 29-1</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 156-2</lctnLotnoAddr>
+<lat>35.5225653073</lat>
+<lot>127.7314925701</lot>
+<dtlPstn>함양교통 뒤 한솔슈퍼 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>한주아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산3길 6</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 160</lctnLotnoAddr>
+<lat>35.5220947262</lat>
+<lot>127.7309609976</lot>
+<dtlPstn>한주아파트 단지 뒤</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>청아아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산중앙길 17</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 154-2</lctnLotnoAddr>
+<lat>35.5229586755</lat>
+<lot>127.7301159660</lot>
+<dtlPstn>청아아파트 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>성림웨딩홀</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 교산중앙길 7</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 182-2</lctnLotnoAddr>
+<lat>35.5231695495</lat>
+<lot>127.7292114284</lot>
+<dtlPstn>성림웨딩홀 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>우두머리곰탕</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1210-1</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 330-12</lctnLotnoAddr>
+<lat>35.5265315347</lat>
+<lot>127.7296392992</lot>
+<dtlPstn>우두머리곰탕(구 풍경소리) 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>미성하이츠빌</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 원교길 36</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 833-4</lctnLotnoAddr>
+<lat>35.5285788286</lat>
+<lot>127.7273655421</lot>
+<dtlPstn>미성하이츠빌 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양농협 진고개지점</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1236-10</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 285</lctnLotnoAddr>
+<lat>35.5274416189</lat>
+<lot>127.7313536041</lot>
+<dtlPstn>함양농협 진고개지점 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>두진 하이츠빌</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1223</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 353-24</lctnLotnoAddr>
+<lat>35.5278470762</lat>
+<lot>127.7297531926</lot>
+<dtlPstn>두진 하이츠빌 입구</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>상림캐슬</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 봉강길 3</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 321-1</lctnLotnoAddr>
+<lat>35.5254365660</lat>
+<lot>127.7285811331</lot>
+<dtlPstn>상림캐슬 입구</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>새들마을빌A동</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양여중길 13</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 1009-16</lctnLotnoAddr>
+<lat>35.5231524905</lat>
+<lot>127.7268562966</lot>
+<dtlPstn>새들마을빌 A동 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>새들마을빌B동</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양여중길 13</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 1009-16</lctnLotnoAddr>
+<lat>35.5231524905</lat>
+<lot>127.7268562966</lot>
+<dtlPstn>새들마을빌 B동 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>천주교 함양성당</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1165</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 977-6</lctnLotnoAddr>
+<lat>35.5228502235</lat>
+<lot>127.7280330950</lot>
+<dtlPstn>천주교 함양성당 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>노랑통닭 함양점</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1156-6</lctnRoadNmAddr>
+<lctnLotnoAddr/>
+<lat>35.5217297</lat>
+<lot>127.7281081</lot>
+<dtlPstn>노랑통닭 함양점 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양도서관</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1143-1</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 운림리 2-3</lctnLotnoAddr>
+<lat>35.5211339869</lat>
+<lot>127.7270495446</lot>
+<dtlPstn>함양도서관 뒤</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>박종건광고방</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양초등길 37</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 운림리 4-6</lctnLotnoAddr>
+<lat>35.5219360940</lat>
+<lot>127.7250337838</lot>
+<dtlPstn>박종건광고방 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양맨션</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양여중길 18-20</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 968-2</lctnLotnoAddr>
+<lat>35.5241443962</lat>
+<lot>127.7268786909</lot>
+<dtlPstn>함양맨션 앞 쓰레기집하장</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>상림명가</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 봉강길 38-1</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 929-6</lctnLotnoAddr>
+<lat>35.5252450649</lat>
+<lot>127.7262014314</lot>
+<dtlPstn>상림명가 입구 맞은편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>수광아트빌</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 운림길 33</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 교산리 1030</lctnLotnoAddr>
+<lat>35.5226351611</lat>
+<lot>127.7233771218</lot>
+<dtlPstn>수광아트빌 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>그린캐슬빌라</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 운림길 13</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 운림리 21</lctnLotnoAddr>
+<lat>35.5210012459</lat>
+<lot>127.7235091948</lot>
+<dtlPstn>그린캐슬빌라 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>돌북3교</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 삼휴길 30</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 백연리 400-1</lctnLotnoAddr>
+<lat>35.5178030438</lat>
+<lot>127.7189874700</lot>
+<dtlPstn>돌북3교 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양고등학교</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1063</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 백연리 253</lctnLotnoAddr>
+<lat>35.5144596265</lat>
+<lot>127.7226855770</lot>
+<dtlPstn>함양고등학교 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>규로 오리이야기</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 한들로 69</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 이은리 262</lctnLotnoAddr>
+<lat>35.5138213706</lat>
+<lot>127.7284490559</lot>
+<dtlPstn>규로 오리이야기 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo>8</mngNo>
+<instlPlcNm>악양면</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>하동군</sggNm>
+<lctnRoadNmAddr>경상남도 하동군 악양면 대축길9-11</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 하동군 악양면 축지리 434-5</lctnLotnoAddr>
+<lat>35.14440549</lat>
+<lot>127.7030864</lot>
+<dtlPstn>악양농협창고</dtlPstn>
+<mngInstNm>하동지역자활센터</mngInstNm>
+<mngInstTelno>055-884-6955+</mngInstTelno>
+<dataCrtrYmd>2024-12-10</dataCrtrYmd>
+<insttCode>5440000</insttCode>
+<insttNm>경상남도 하동군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>조은연리지</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 인당2길 41-12</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 이은리 311</lctnLotnoAddr>
+<lat>35.5124513316</lat>
+<lot>127.7302078871</lot>
+<dtlPstn>인당 조은연리지 B동 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>성민보육원</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 인당2길 35-1</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 이은리 324-4</lctnLotnoAddr>
+<lat>35.5123514707</lat>
+<lot>127.7296714768</lot>
+<dtlPstn>성민보육원 옆 길 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>인당강변길</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr/>
+<lctnLotnoAddr>경상남도 함양군 함양읍 이은리 1139-64</lctnLotnoAddr>
+<lat>35.5120658562</lat>
+<lot>127.7322739430</lot>
+<dtlPstn>인당 강변길 연꽃선녀 설화보살 뒤편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>SK엔크린 물레방아주유소</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 한들로 92</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 570-5</lctnLotnoAddr>
+<lat>35.5153691432</lat>
+<lot>127.7301634276</lot>
+<dtlPstn>하림 물레방아주유소 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>하림 강변군부대</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 하림강변길 43-12</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 915-94</lctnLotnoAddr>
+<lat>35.5124790433</lat>
+<lot>127.7335285454</lot>
+<dtlPstn>하림 강변군부대 건너편</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo>22</mngNo>
+<instlPlcNm>남산4길 30, (교현동)</instlPlcNm>
+<ctpvNm>충청북도</ctpvNm>
+<sggNm>충주시</sggNm>
+<lctnRoadNmAddr>충청북도 충주시 남산4길 30, (교현동)</lctnRoadNmAddr>
+<lctnLotnoAddr/>
+<lat>36.96454741</lat>
+<lot>127.9449645</lot>
+<dtlPstn>도로변</dtlPstn>
+<mngInstNm>충주시의류협회</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-30</dataCrtrYmd>
+<insttCode>4390000</insttCode>
+<insttNm>충청북도 충주시</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>한얼전기</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 한들로 113</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 650-6</lctnLotnoAddr>
+<lat>35.5171627609</lat>
+<lot>127.7305693627</lot>
+<dtlPstn>한얼전기 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>볼빨간쭈꾸미</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 동위천3길 23</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 903</lctnLotnoAddr>
+<lat>35.5159591744</lat>
+<lot>127.7277835780</lot>
+<dtlPstn>볼빨간쭈꾸미 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>원불교 함양교당</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평7길 22</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 899-3</lctnLotnoAddr>
+<lat>35.5167793394</lat>
+<lot>127.7275598121</lot>
+<dtlPstn>원불교 함양교당 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>함양한성사랑채아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 함양로 1112</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 720-5</lctnLotnoAddr>
+<lat>35.5180773671</lat>
+<lot>127.7271112745</lot>
+<dtlPstn>사랑채아파트 내</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>아람빌라</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평3길 65</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 595-80</lctnLotnoAddr>
+<lat>35.5162722723</lat>
+<lot>127.7288446810</lot>
+<dtlPstn>아람빌라 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>다경축산정육점</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평5길 37</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 647-5</lctnLotnoAddr>
+<lat>35.5169213797</lat>
+<lot>127.7295000712</lot>
+<dtlPstn>다경축산정육점 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>진하맨션A</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평3길 24</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 627-5</lctnLotnoAddr>
+<lat>35.5195784381</lat>
+<lot>127.7309014723</lot>
+<dtlPstn>진하맨션A</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>진하맨션B</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평3길 24</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 627-5</lctnLotnoAddr>
+<lat>35.5195784381</lat>
+<lot>127.7309014723</lot>
+<dtlPstn>진하맨션B</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>청해수산</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평길 12-4</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 609-1</lctnLotnoAddr>
+<lat>35.5195651180</lat>
+<lot>127.7285892529</lot>
+<dtlPstn>청해수산 옆</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>명성아파트</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 용평2길 12</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 613-15</lctnLotnoAddr>
+<lat>35.5200043802</lat>
+<lot>127.7298005960</lot>
+<dtlPstn>명성아파트 뒤</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>성심병원</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 고운로 70</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 613-6</lctnLotnoAddr>
+<lat>35.5207030320</lat>
+<lot>127.7293124797</lot>
+<dtlPstn>성심병원 앞</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>성심병원 별관 뒤</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 고운로 70</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 용평리 613-6</lctnLotnoAddr>
+<lat>35.5207030320</lat>
+<lot>127.7293124797</lot>
+<dtlPstn>성심병원 별관 뒤</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+<item>
+<mngNo/>
+<instlPlcNm>관변마을회관</instlPlcNm>
+<ctpvNm>경상남도</ctpvNm>
+<sggNm>함양군</sggNm>
+<lctnRoadNmAddr>경상남도 함양군 함양읍 고운로 232</lctnRoadNmAddr>
+<lctnLotnoAddr>경상남도 함양군 함양읍 신관리 317-8</lctnLotnoAddr>
+<lat>35.5226504655</lat>
+<lot>127.7466070958</lot>
+<dtlPstn>관변마을회관</dtlPstn>
+<mngInstNm>함양자원</mngInstNm>
+<mngInstTelno/>
+<dataCrtrYmd>2024-11-26</dataCrtrYmd>
+<insttCode>5460000</insttCode>
+<insttNm>경상남도 함양군</insttNm>
+</item>
+</items>
+<numOfRows>50</numOfRows>
+<pageNo>1</pageNo>
+<totalCount>5911</totalCount>
+</body>
+</response>
